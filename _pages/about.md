@@ -30,6 +30,12 @@ My research interests include Transfer Learning, Semi/Self-Supervised Learning, 
   html[data-theme="dark"] #news { color: #ef9a9a; }
 </style>
 
+<div class="news-item">
+  <div class="news-text">
+    <strong>[Dec. 2026]</strong> Joined <strong class="news-venue">POSCO DX</strong> as a Computer Vision Engineer
+  </div>
+</div>
+
 <div class="news-item news-item--stacked">
   <img src="{{ base_path }}/images/epar_teaser.png" alt="WACV 2027 EPAR teaser" />
   <div class="news-text">
