@@ -32,7 +32,7 @@ My research interests include Transfer Learning, Semi/Self-Supervised Learning, 
 
 <div class="news-item">
   <div class="news-text">
-    <strong>[Dec. 2026]</strong> Joined <strong class="news-venue">POSCO DX</strong> as a Computer Vision Engineer
+    <strong>[Dec. 2026]</strong> Will join <strong class="news-venue">POSCO DX</strong> as a Computer Vision Engineer in Feb. 2027
   </div>
 </div>
 
